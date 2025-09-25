@@ -1,0 +1,9 @@
+2025/09/21-17:32:44.821 7 Reusing MANIFEST /home/arch/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2025/09/21-17:32:44.822 7 Recovering log #3
+2025/09/21-17:32:44.822 7 Reusing old log /home/arch/.config/chromium/Default/Local Storage/leveldb/000003.log 
+2025/09/21-18:48:12.435 7 Level-0 table #5: started
+2025/09/21-18:48:12.471 7 Level-0 table #5: 26166 bytes OK
+2025/09/21-18:48:12.477 7 Delete type=0 #3
+2025/09/21-20:33:23.434 5 Level-0 table #7: started
+2025/09/21-20:33:23.469 5 Level-0 table #7: 27262 bytes OK
+2025/09/21-20:33:23.472 5 Delete type=0 #4
